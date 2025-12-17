@@ -71,7 +71,7 @@ function BasicInfo({
       </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="max-sm:h-56 h-full">
+        <div className="max-sm:h-64 h-full flex flex-col">
           <h2 className="bg-orange-500 p-0.5 rounded-2xl text-white text-xl lg:text-2xl">
             Macronutrients
           </h2>
@@ -99,10 +99,12 @@ function BasicInfo({
             {pieData.map((item) => (
               <div key={item.name} className="flex items-center gap-2">
                 <div
-                  className="w-4 h-4 rounded-sm"
+                  className="max-sm:w-3 max-sm:h-3 w-4 h-4 rounded-sm"
                   style={{ backgroundColor: item.color }}
                 />
-                <span className="text-sm font-medium">{item.name}</span>
+                <span className="text-sm max-sm:text-xs font-medium">
+                  {item.name}
+                </span>
               </div>
             ))}
           </div>

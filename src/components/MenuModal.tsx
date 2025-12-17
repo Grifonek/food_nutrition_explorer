@@ -66,6 +66,7 @@ function MenuModal(props) {
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search categories..."
               className="w-full p-2 border-2 rounded-lg border-orange-500 focus:border-orange-300 focus:outline-hidden"
+              autoFocus
             />
           </div>
         )}
@@ -85,7 +86,7 @@ function MenuModal(props) {
 
                     toast.success(
                       <span>
-                        Added <strong>{item.Description}</strong> to your cart!
+                        Added <strong>{item.Description}</strong> to your view!
                       </span>
                     );
                   }}
@@ -111,7 +112,11 @@ function MenuModal(props) {
                     setSearch("");
                     handleBubbleClick(key);
                   }}
-                  className="px-4 py-2 bg-orange-200 hover:bg-orange-300 rounded-full"
+                  className={`px-4 py-2 hover:bg-orange-300 rounded-full ${
+                    key.toLowerCase() === search.trim().toLowerCase()
+                      ? "bg-orange-400 font-bold hover:bg-orange-500"
+                      : "bg-orange-200"
+                  }`}
                 >
                   {key}
                 </button>

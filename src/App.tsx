@@ -64,7 +64,7 @@ export default function App() {
       ? categoryKeys.filter((k) =>
           k.toLowerCase().includes(search.toLowerCase())
         )
-      : categoryKeys;
+      : categoryKeys.sort();
 
   // function for clicking on food item
   const handleBubbleClick = (keyOrItem: any) => {

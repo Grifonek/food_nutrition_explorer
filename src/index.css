@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+svg:focus,
+svg *:focus {
+  outline: none;
+}

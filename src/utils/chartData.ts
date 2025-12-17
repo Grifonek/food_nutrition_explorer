@@ -7,28 +7,16 @@ export const getMineralData = (selectedItem: any, cartSummary: any) => {
       cartSum: cartSummary?.["Data.Major Minerals.Calcium"] || 0,
     },
     {
-      name: "Fe",
-      nameLong: "Iron",
-      value: selectedItem?.["Data.Major Minerals.Iron"] || 0,
-      cart: cartSummary?.["Data.Major Minerals.Iron"] || 0,
-    },
-    {
       name: "Cu",
       nameLong: "Copper",
       value: selectedItem?.["Data.Major Minerals.Copper"] || 0,
       cart: cartSummary?.["Data.Major Minerals.Copper"] || 0,
     },
     {
-      name: "Mg",
-      nameLong: "Magnesium",
-      value: selectedItem?.["Data.Major Minerals.Magnesium"] || 0,
-      cart: cartSummary?.["Data.Major Minerals.Magnesium"] || 0,
-    },
-    {
-      name: "P",
-      nameLong: "Phosphorus",
-      value: selectedItem?.["Data.Major Minerals.Phosphorus"] || 0,
-      cart: cartSummary?.["Data.Major Minerals.Phosphorus"] || 0,
+      name: "Fe",
+      nameLong: "Iron",
+      value: selectedItem?.["Data.Major Minerals.Iron"] || 0,
+      cart: cartSummary?.["Data.Major Minerals.Iron"] || 0,
     },
     {
       name: "K",
@@ -37,10 +25,22 @@ export const getMineralData = (selectedItem: any, cartSummary: any) => {
       cart: cartSummary?.["Data.Major Minerals.Potassium"] || 0,
     },
     {
+      name: "Mg",
+      nameLong: "Magnesium",
+      value: selectedItem?.["Data.Major Minerals.Magnesium"] || 0,
+      cart: cartSummary?.["Data.Major Minerals.Magnesium"] || 0,
+    },
+    {
       name: "Na",
       nameLong: "Sodium",
       value: selectedItem?.["Data.Major Minerals.Sodium"] || 0,
       cart: cartSummary?.["Data.Major Minerals.Sodium"] || 0,
+    },
+    {
+      name: "P",
+      nameLong: "Phosphorus",
+      value: selectedItem?.["Data.Major Minerals.Phosphorus"] || 0,
+      cart: cartSummary?.["Data.Major Minerals.Phosphorus"] || 0,
     },
     {
       name: "Zn",
@@ -60,16 +60,16 @@ export const getVitaminsData = (selectedItem: any, cartSummary: any) => {
       cart: cartSummary?.["Data.Vitamins.Vitamin A - RAE"] / 1000 || 0,
     },
     {
-      name: "B12",
-      nameLong: "Vitamin B12",
-      value: selectedItem?.["Data.Vitamins.Vitamin B12"] / 1000 || 0,
-      cart: cartSummary?.["Data.Vitamins.Vitamin B12"] / 1000 || 0,
-    },
-    {
       name: "B6",
       nameLong: "Vitamin B6",
       value: selectedItem?.["Data.Vitamins.Vitamin B6"] || 0,
       cart: cartSummary?.["Data.Vitamins.Vitamin B6"] || 0,
+    },
+    {
+      name: "B12",
+      nameLong: "Vitamin B12",
+      value: selectedItem?.["Data.Vitamins.Vitamin B12"] / 1000 || 0,
+      cart: cartSummary?.["Data.Vitamins.Vitamin B12"] / 1000 || 0,
     },
     {
       name: "C",
@@ -98,19 +98,19 @@ export const getPieData = (selectedItem: any, cartSummary: any) => {
       name: "Protein",
       value: selectedItem?.["Data.Protein"] || 0,
       cart: cartSummary?.["Data.Protein"] || 0,
-      color: "#f87171",
+      color: "#d95f02",
     },
     {
       name: "Carbs",
       value: selectedItem?.["Data.Carbohydrate"] || 0,
       cart: cartSummary?.["Data.Carbohydrate"] || 0,
-      color: "#a3e635",
+      color: "#1b9e77",
     },
     {
       name: "Fat",
       value: selectedItem?.["Data.Fat.Total Lipid"] || 0,
       cart: cartSummary?.["Data.Fat.Total Lipid"] || 0,
-      color: "#facc15",
+      color: "#7570b3",
     },
   ];
 };

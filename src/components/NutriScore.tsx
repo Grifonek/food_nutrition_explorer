@@ -76,7 +76,7 @@ export default function NutriScore({ item }) {
   const letters = ["A", "B", "C", "D", "E"];
 
   return (
-    <div className="mt-5 sm:mt-28 flex flex-col items-center">
+    <div className="mt-5 sm:mt-12 flex flex-col items-center">
       <div className="flex gap-2">
         {letters.map((letter) => {
           const isActive = letter === grade;

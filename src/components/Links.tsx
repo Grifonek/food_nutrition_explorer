@@ -15,7 +15,8 @@ export function Top10() {
 export function GitHub() {
   return (
     <a
-      href="#"
+      href="https://github.com/Grifonek/food_nutrition_explorer"
+      target="_blank"
       className="flex gap-x-1 px-6 py-3 bg-orange-500 text-white rounded-xl shadow cursor-pointer hover:bg-orange-600 font-semibold text-lg items-center justify-center"
     >
       <Github /> Code
