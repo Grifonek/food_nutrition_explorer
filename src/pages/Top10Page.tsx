@@ -88,7 +88,7 @@ export default function Top10Page() {
               <th className="py-3 text-lg font-semibold">Food</th>
 
               <th className="py-3 text-lg font-semibold w-48 text-center">
-                {NUTRIENT_MAP[selectedOption][1]} / 100g
+                {NUTRIENT_MAP[selectedOption][1]} [mg] / 100g
               </th>
             </tr>
           </thead>
